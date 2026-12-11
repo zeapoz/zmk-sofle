@@ -135,7 +135,7 @@
 &kp TILDE  &trans  &trans          &trans    &trans     &trans     &trans  &trans     &trans    &trans    &trans      &trans  &trans
 &trans     &trans  &kp UNDERSCORE  &kp STAR  &kp AMPS   &kp EXCL   &trans  &kp HASH   &kp LPAR  &kp RPAR  &kp STAR    &trans  &trans
 &trans     &trans  &kp MINUS       &kp PLUS  &kp EQUAL  &kp HASH   &trans  &kp CARET  &kp LBRC  &kp RBRC  &kp DOLLAR  &trans  &trans
-&trans     &trans  &kp LT          &kp GT    &kp BAR    &kp COLON  &trans  &trans     &kp LBKT  &kp RBKT  &trans      &trans  &trans
+&trans     &trans  &kp LT          &kp GT    &kp PIPE   &kp COLON  &trans  &trans     &kp LBKT  &kp RBKT  &trans      &trans  &trans
 &trans     &trans  &trans          &trans    &trans     &trans     &trans  &trans     &trans    &trans    &trans      &trans
             >;
 
